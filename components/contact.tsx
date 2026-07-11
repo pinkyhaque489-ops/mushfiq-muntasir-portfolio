@@ -3,33 +3,27 @@
 import { useState, type FormEvent } from 'react'
 import { motion } from 'framer-motion'
 import { Mail, Send, Check } from 'lucide-react'
-import { FaWhatsapp, FaFacebookF, FaLinkedinIn } from 'react-icons/fa6'
+import { FaWhatsapp, FaFacebookF } from 'react-icons/fa6'
 import { Reveal } from './reveal'
 
 const channels = [
   {
-    icon: Mail,
-    label: 'Email',
-    value: 'hello@mushfiqmuntasir.com',
-    href: 'mailto:hello@mushfiqmuntasir.com',
-  },
-  {
     icon: FaWhatsapp,
     label: 'WhatsApp',
-    value: '+1 (555) 010-2030',
-    href: 'https://wa.me/15550102030',
+    value: '+880 1745 542553',
+    href: 'https://wa.me/8801745542553',
   },
   {
     icon: FaFacebookF,
     label: 'Facebook',
-    value: '/mushfiqmuntasir',
-    href: 'https://facebook.com',
+    value: 'Mushfiq Muntasir',
+    href: 'https://www.facebook.com/profile.php?id=61591872807568',
   },
   {
-    icon: FaLinkedinIn,
-    label: 'LinkedIn',
-    value: '/in/mushfiqmuntasir',
-    href: 'https://linkedin.com',
+    icon: Mail,
+    label: 'Email',
+    value: 'mushfiqmuntasir779@gmail.com',
+    href: 'mailto:mushfiqmuntasir779@gmail.com',
   },
 ]
 

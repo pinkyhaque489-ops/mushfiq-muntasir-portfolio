@@ -1,13 +1,16 @@
 'use client'
 
 import { Mail } from 'lucide-react'
-import { FaWhatsapp, FaFacebookF, FaLinkedinIn } from 'react-icons/fa6'
+import { FaWhatsapp, FaFacebookF } from 'react-icons/fa6'
 
 const socials = [
-  { icon: FaFacebookF, label: 'Facebook', href: 'https://facebook.com' },
-  { icon: FaLinkedinIn, label: 'LinkedIn', href: 'https://linkedin.com' },
-  { icon: FaWhatsapp, label: 'WhatsApp', href: 'https://wa.me/15550102030' },
-  { icon: Mail, label: 'Email', href: 'mailto:hello@mushfiqmuntasir.com' },
+  {
+    icon: FaFacebookF,
+    label: 'Facebook',
+    href: 'https://www.facebook.com/profile.php?id=61591872807568',
+  },
+  { icon: FaWhatsapp, label: 'WhatsApp', href: 'https://wa.me/8801745542553' },
+  { icon: Mail, label: 'Email', href: 'mailto:mushfiqmuntasir779@gmail.com' },
 ]
 
 export function Footer() {

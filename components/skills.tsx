@@ -9,7 +9,6 @@ const skills = [
   { name: 'SEO', level: 85 },
   { name: 'Canva', level: 95 },
   { name: 'Photoshop', level: 80 },
-  { name: 'Analytics', level: 90 },
 ]
 
 export function Skills() {

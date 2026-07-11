@@ -1,8 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Search, TrendingUp, PenLine, LayoutGrid } from 'lucide-react'
-import { FaFacebookF, FaInstagram } from 'react-icons/fa6'
+import { Search, TrendingUp, PenLine, Share2 } from 'lucide-react'
+import { FaFacebookF } from 'react-icons/fa6'
 import type { ComponentType } from 'react'
 import { Reveal } from './reveal'
 
@@ -20,15 +20,15 @@ const services: Service[] = [
       'High-converting Meta ad campaigns engineered to maximize ROAS and scale profitably.',
   },
   {
-    icon: FaInstagram,
-    title: 'Instagram Marketing',
-    description:
-      'Creative-led Instagram strategies that build engaged communities and drive sales.',
-  },
-  {
     icon: TrendingUp,
     title: 'Google Ads',
     description: 'Search, display, and shopping campaigns that capture high-intent buyers.',
+  },
+  {
+    icon: Share2,
+    title: 'Social Media Marketing',
+    description:
+      'Creative-led strategies across platforms that build engaged communities and drive sales.',
   },
   {
     icon: Search,
@@ -37,13 +37,8 @@ const services: Service[] = [
   },
   {
     icon: PenLine,
-    title: 'Content Marketing',
+    title: 'Content Strategy',
     description: 'Story-driven content funnels that nurture leads and convert audiences.',
-  },
-  {
-    icon: LayoutGrid,
-    title: 'Social Media Management',
-    description: 'End-to-end management that keeps your brand consistent and always-on.',
   },
 ]
 
