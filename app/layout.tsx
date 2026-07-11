@@ -18,7 +18,9 @@ const poppins = Poppins({
 
 const siteUrl = 'https://mushfiq-muntasir.vercel.app'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = {verification: {
+  google: "HHrsKYhcounK9S1Aw0oGSxBreB-RgshHrW7qtt32DBU",
+},
   metadataBase: new URL(siteUrl),
   title: {
     default: 'Mushfiq Muntasir — Digital Marketer & Meta Ads Specialist',
