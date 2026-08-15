@@ -1,7 +1,7 @@
 'use client'
 
 import { Mail } from 'lucide-react'
-import { FaWhatsapp, FaFacebookF } from 'react-icons/fa6'
+import { FaWhatsapp, FaFacebookF, FaInstagram } from 'react-icons/fa6'
 
 const socials = [
   {
@@ -10,6 +10,11 @@ const socials = [
     href: 'https://www.facebook.com/profile.php?id=61591872807568',
   },
   { icon: FaWhatsapp, label: 'WhatsApp', href: 'https://wa.me/8801745542553' },
+  {
+  icon: FaInstagram,
+  label: 'Instagram',
+  href: 'https://www.instagram.com/m_4munt7ir/',
+},
   { icon: Mail, label: 'Email', href: 'mailto:mushfiqmuntasir779@gmail.com' },
 ]
 
