@@ -7,6 +7,7 @@ import { Portfolio } from '@/components/portfolio'
 import { Testimonials } from '@/components/testimonials'
 import { Contact } from '@/components/contact'
 import { Footer } from '@/components/footer'
+import { InstagramGrowth } from '@/components/instagram-growth'
 
 export default function Home() {
   return (
