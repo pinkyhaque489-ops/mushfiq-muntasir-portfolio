@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from 'react'
 import { motion } from 'framer-motion'
 import { Mail, Send, Check } from 'lucide-react'
-import { FaWhatsapp, FaFacebookF } from 'react-icons/fa6'
+import { FaWhatsapp, FaFacebookF, FaInstagram } from 'react-icons/fa6'
 import { Reveal } from './reveal'
 
 const channels = [
