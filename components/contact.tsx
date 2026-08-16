@@ -1,7 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { Mail, MessageCircle, Send, Facebook } from 'lucide-react'
+import { Mail, MessageCircle, Send } from 'lucide-react'
+import { FaFacebookF } from 'react-icons/fa6'
 
 export function Contact() {
   const [sending, setSending] = useState(false)
@@ -59,7 +60,7 @@ export function Contact() {
               className="flex items-center gap-4 rounded-2xl border border-border bg-background/40 p-5 transition hover:border-primary/40"
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-                <Facebook size={21} />
+                <FaFacebookF size={21} />
               </div>
 
               <div>
