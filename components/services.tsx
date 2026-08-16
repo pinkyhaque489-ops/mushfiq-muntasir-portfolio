@@ -14,6 +14,18 @@ type Service = {
 
 const services: Service[] = [
   {
+  icon: Share2,
+  title: 'Social Media Marketing',
+  description:
+    'Creative-led strategies across platforms that build engaged communities and drive sales.',
+},
+  {
+  icon: Share2,
+  title: 'Facebook Growth Package',
+  description:
+    'Organic Facebook growth strategy to increase reach, engagement, and audience growth. Starting at ৳700.',
+},
+  {
     icon: FaFacebookF,
     title: 'Facebook Ads',
     description:
