@@ -1,143 +1,187 @@
 'use client'
 
-import { useState, type FormEvent } from 'react'
-import { motion } from 'framer-motion'
-import { Mail, Send, Check } from 'lucide-react'
-import { FaWhatsapp, FaFacebookF, FaInstagram } from 'react-icons/fa6'
-import { Reveal } from './reveal'
-
-const channels = [
-  {
-    icon: FaWhatsapp,
-    label: 'WhatsApp',
-    value: '+880 1745 542553',
-    href: 'https://wa.me/8801745542553',
-  },
-  {
-    icon: FaFacebookF,
-    label: 'Facebook',
-    value: 'Mushfiq Muntasir',
-    href: 'https://www.facebook.com/profile.php?id=61591872807568',
-  },
-  {
-    icon: Mail,
-    label: 'Email',
-    value: 'mushfiqmuntasir779@gmail.com',
-    href: 'mailto:mushfiqmuntasir779@gmail.com',
-  },
-]
+import { useState } from 'react'
+import { Mail, MessageCircle, Send, Facebook } from 'lucide-react'
 
 export function Contact() {
-  const [sent, setSent] = useState(false)
-
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-    setSent(true)
-    e.currentTarget.reset()
-    setTimeout(() => setSent(false), 4000)
-  }
+  const [sending, setSending] = useState(false)
 
   return (
     <section id="contact" className="relative px-5 py-24">
       <div className="mx-auto max-w-6xl">
-        <Reveal className="mx-auto max-w-2xl text-center">
+
+        {/* Heading */}
+        <div className="mx-auto max-w-2xl text-center">
           <span className="font-display text-sm font-semibold uppercase tracking-widest text-primary">
             Contact
           </span>
-          <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
-            Let&apos;s grow your business
+
+          <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl">
+            Let's grow your business
           </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground text-pretty">
-            Have a project in mind? Send me a message and I&apos;ll get back to you within 24 hours.
+
+          <p className="mt-4 leading-relaxed text-muted-foreground">
+            Have a project in mind? Send me a message and I'll get back to you
+            within 24 hours.
           </p>
-        </Reveal>
+        </div>
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-5">
-          <Reveal direction="right" className="lg:col-span-2">
-            <div className="flex h-full flex-col gap-3">
-              {channels.map((c) => (
-                <a
-                  key={c.label}
-                  href={c.href}
-                  target={c.href.startsWith('http') ? '_blank' : undefined}
-                  rel={c.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="group flex items-center gap-4 rounded-2xl glass p-5 transition-colors hover:border-primary/40"
-                >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/15 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                    <c.icon size={18} />
-                  </div>
-                  <div className="min-w-0">
-                    <div className="text-sm text-muted-foreground">{c.label}</div>
-                    <div className="truncate font-medium">{c.value}</div>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </Reveal>
+        {/* Contact Area */}
+        <div className="mt-14 grid gap-8 lg:grid-cols-2">
 
-          <Reveal direction="left" className="lg:col-span-3">
-            <form onSubmit={handleSubmit} className="rounded-2xl glass p-6 sm:p-8">
-              <div className="grid gap-5">
-                <div>
-                  <label htmlFor="name" className="mb-2 block text-sm font-medium">
-                    Name
-                  </label>
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="Your name"
-                    className="w-full rounded-xl border border-border bg-background/60 px-4 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="email" className="mb-2 block text-sm font-medium">
-                    Email
-                  </label>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="you@company.com"
-                    className="w-full rounded-xl border border-border bg-background/60 px-4 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="message" className="mb-2 block text-sm font-medium">
-                    Message
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    required
-                    rows={5}
-                    placeholder="Tell me about your project and goals..."
-                    className="w-full resize-none rounded-xl border border-border bg-background/60 px-4 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary"
-                  />
-                </div>
-                <motion.button
-                  type="submit"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 font-medium text-primary-foreground red-glow"
-                >
-                  {sent ? (
-                    <>
-                      <Check size={18} />
-                      Message Sent
-                    </>
-                  ) : (
-                    <>
-                      <Send size={18} />
-                      Send Message
-                    </>
-                  )}
-                </motion.button>
+          {/* Contact Info */}
+          <div className="space-y-4">
+
+            <a
+              href="https://wa.me/8801745542553"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-4 rounded-2xl border border-border bg-background/40 p-5 transition hover:border-primary/40"
+            >
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                <MessageCircle size={21} />
               </div>
-            </form>
-          </Reveal>
+
+              <div>
+                <p className="text-sm text-muted-foreground">
+                  WhatsApp
+                </p>
+                <p className="font-semibold">
+                  +880 1745 542553
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="https://www.facebook.com/profile.php?id=61591872807568"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-4 rounded-2xl border border-border bg-background/40 p-5 transition hover:border-primary/40"
+            >
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                <Facebook size={21} />
+              </div>
+
+              <div>
+                <p className="text-sm text-muted-foreground">
+                  Facebook
+                </p>
+                <p className="font-semibold">
+                  Mushfiq Muntasir
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="mailto:mushfiqmuntasir779@gmail.com"
+              className="flex items-center gap-4 rounded-2xl border border-border bg-background/40 p-5 transition hover:border-primary/40"
+            >
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                <Mail size={21} />
+              </div>
+
+              <div>
+                <p className="text-sm text-muted-foreground">
+                  Email
+                </p>
+                <p className="font-semibold">
+                  mushfiqmuntasir779@gmail.com
+                </p>
+              </div>
+            </a>
+
+          </div>
+
+          {/* Message Form */}
+          <form
+            action="https://formsubmit.co/mushfiqmuntasir779@gmail.com"
+            method="POST"
+            onSubmit={() => setSending(true)}
+            className="rounded-2xl border border-border bg-background/40 p-7"
+          >
+
+            {/* FormSubmit Settings */}
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Message From Mushfiq Muntasir Website"
+            />
+
+            <input
+              type="hidden"
+              name="_captcha"
+              value="false"
+            />
+
+            <input
+              type="hidden"
+              name="_template"
+              value="table"
+            />
+
+            <input
+              type="hidden"
+              name="_next"
+              value="https://mushfiq-muntasir.vercel.app/#contact"
+            />
+
+            {/* Name */}
+            <div>
+              <label className="text-sm font-medium">
+                Name
+              </label>
+
+              <input
+                type="text"
+                name="name"
+                required
+                placeholder="Your name"
+                className="mt-2 w-full rounded-xl border border-border bg-transparent px-4 py-3 outline-none transition placeholder:text-muted-foreground focus:border-primary"
+              />
+            </div>
+
+            {/* Email */}
+            <div className="mt-5">
+              <label className="text-sm font-medium">
+                Email
+              </label>
+
+              <input
+                type="email"
+                name="email"
+                required
+                placeholder="you@company.com"
+                className="mt-2 w-full rounded-xl border border-border bg-transparent px-4 py-3 outline-none transition placeholder:text-muted-foreground focus:border-primary"
+              />
+            </div>
+
+            {/* Message */}
+            <div className="mt-5">
+              <label className="text-sm font-medium">
+                Message
+              </label>
+
+              <textarea
+                name="message"
+                required
+                rows={5}
+                placeholder="Tell me about your project and goals..."
+                className="mt-2 w-full resize-none rounded-xl border border-border bg-transparent px-4 py-3 outline-none transition placeholder:text-muted-foreground focus:border-primary"
+              />
+            </div>
+
+            {/* Submit */}
+            <button
+              type="submit"
+              disabled={sending}
+              className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              <Send size={18} />
+
+              {sending ? 'Sending...' : 'Send Message'}
+            </button>
+
+          </form>
         </div>
       </div>
     </section>
