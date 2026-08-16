@@ -2,16 +2,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import {
-  Search,
-  TrendingUp,
-  PenLine,
-  Share2,
-  X,
-  MessageCircle,
-  Instagram,
-  Megaphone,
-} from 'lucide-react'
+import { Search, TrendingUp, Megaphone, Share2 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Reveal } from './reveal'
 
