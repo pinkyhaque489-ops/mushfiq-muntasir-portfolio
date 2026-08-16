@@ -10,6 +10,8 @@ type Service = {
   icon: ComponentType<{ size?: number; className?: string }>
   title: string
   description: string
+  price?: string
+details?: string[]
 }
 
 const services: Service[] = [
@@ -23,7 +25,15 @@ const services: Service[] = [
   icon: Share2,
   title: 'Facebook Growth Package',
   description:
-    'Organic Facebook growth strategy to increase reach, engagement, and audience growth. Starting at ৳700.',
+    'Organic Facebook growth strategy to increase reach, engagement, and audience growth.',
+  price: '৳700',
+  details: [
+    'Facebook page growth strategy',
+    'Audience targeting',
+    'Content growth guidance',
+    'Engagement improvement',
+    'Organic growth focused',
+  ],
 },
   {
     icon: FaFacebookF,
