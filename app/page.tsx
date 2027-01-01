@@ -8,6 +8,7 @@ import { Testimonials } from '@/components/testimonials'
 import { Contact } from '@/components/contact'
 import { Footer } from '@/components/footer'
 import { InstagramGrowth } from '@/components/instagram-growth'
+import { MMAIChat } from '@/components/mm-ai-chat'
 
 export default function Home() {
   return (
@@ -21,7 +22,8 @@ export default function Home() {
       <Portfolio />
       <Testimonials />
       <Contact />
-      <Footer />
-    </main>
+<Footer />
+<MMAIChat />
+</main>
   )
 }
