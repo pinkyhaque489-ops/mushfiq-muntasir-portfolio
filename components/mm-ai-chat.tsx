@@ -67,7 +67,8 @@ export function MMAIChat() {
         throw new Error('AI response failed')
       }
 
-      const answer = await response.text()
+const data = await response.json()
+const answer = data.answer || 'No response received.'
 
       setMessages((prev) => [
         ...prev,
